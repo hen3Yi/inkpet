@@ -15,7 +15,7 @@ Windows 上的 Live2D 桌宠。窗口透明、置顶，只有角色身上挡鼠�
 > - Other programs can control it through a small local HTTP API.
 > - Whenever you save the PSD, it rebuilds the Live2D model with PSD2Live.
 > - The Live2D Cubism SDK is **not** included. Download it from Live2D, accept their license, then run `npm run setup`.
-> - Documentation is in Chinese. Code is MIT; the bundled character's art is CC BY-NC 4.0.
+> - Documentation is in Chinese. Code is MIT; the bundled character's art (artwork, PSD, Live2D model) is CC0 1.0; its name, setting and lines are CC BY-NC 4.0.
 
 ## 能做什么
 
@@ -233,9 +233,8 @@ docs/                   文档
 ## 许可
 
 - **代码**：[MIT](LICENSE)。
-- **苏墨**：这个角色的名字、设定、台词、立绘、PSD、Live2D 模型（`assets/live2d/sumo/`、`assets/sumo/`，以及 `characters/sumo.json` 里的角色内容）用 [CC BY-NC 4.0](LICENSE-ART.md)：
-  - 可以转载、改编，要署名。
-  - 不能用于商业目的。
+- **苏墨的形象**：立绘、PSD、Live2D 模型（`assets/live2d/sumo/`、`assets/sumo/`）用 [CC0 1.0](LICENSE-ART.md)，可以随便用、随便改，能商用，不用署名。
+- **苏墨的名字、设定、台词**（`characters/sumo.json` 里的角色内容）用 [CC BY-NC 4.0](LICENSE-ART.md)，可以转载、改编，要署名，不能用于商业目的。
 - **Live2D Cubism SDK**：不在本仓库里。它是 Live2D Inc. 的软件，用的人自己下载，并同意 Live2D 的许可协议。
   - 把基于本项目做的东西拿去发布之前，请先读 Live2D 的[发布许可](https://www.live2d.com/en/sdk/license/)。
   - 能让用户自己加模型的程序，可能属于 Live2D 说的「[拓展性应用（Expandable Application）](https://www.live2d.com/en/?p=607)」。

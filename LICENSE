@@ -24,8 +24,10 @@ SOFTWARE.
 
 This license covers the program code in this repository. It does not cover:
 
-- the character "苏墨" (Sumo) and its artwork, PSD files and Live2D model
-  (assets/live2d/sumo/, assets/sumo/, and the character content in
+- the artwork, PSD files and Live2D model of the character "苏墨" (Sumo)
+  (assets/live2d/sumo/, assets/sumo/), which are released under CC0 1.0,
+  see LICENSE-ART.md;
+- the character's name, setting and lines (the character content in
   characters/sumo.json), which are licensed under CC BY-NC 4.0, see
   LICENSE-ART.md;
 - the Live2D Cubism SDK, which is not part of this repository;
